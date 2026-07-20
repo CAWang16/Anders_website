@@ -38,6 +38,12 @@ export default function LinkHub() {
       icon: <span className="text-lg">💼</span>,
       external: false,
     },
+    {
+      label: "My Life Story",
+      href: "/story",
+      icon: <span className="text-lg">🎬</span>,
+      external: false,
+    },
     
   ];
 
